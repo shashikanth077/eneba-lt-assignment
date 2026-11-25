@@ -1,6 +1,6 @@
 # KEYMART – a marketplace for digital game keys
 
-> Built for the **Eneba Intern Assignment 2027**: a marketplace that looks and works like [eneba.com](https://www.eneba.com/lt/): browse and search games, compare offers from several sellers, pay with Stripe (test mode) and receive a digital key. "KEYMART" is a placeholder brand name; no real money moves and no real game keys are sold.
+> Built for the **Eneba Assignment 2027**: a marketplace that looks and works like [eneba.com](https://www.eneba.com/lt/): browse and search games, compare offers from several sellers, pay with Stripe (test mode) and receive a digital key. "KEYMART" is a placeholder brand name; no real money moves and no real game keys are sold.
 
 | | |
 |---|---|
